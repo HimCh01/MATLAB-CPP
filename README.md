@@ -1,0 +1,1 @@
+As a part of the academic course, Gauss-Jordan, the least squares method, Simpson's 1/3 rule, forward interpolation, Euler's method, and polynomial interpolation using Newton's divided difference method were implemented in C++ and MATLAB.
